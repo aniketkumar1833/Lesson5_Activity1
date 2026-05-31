@@ -1,0 +1,2 @@
+# Lesson5_Activity1
+In this activity, you will transform a plain HTML page into a fully structured semantic webpage. You will replace generic div containers with meaningful semantic tags, add navigation links, embed a real image with a caption, and complete the footer to build a real Kids Health Guide.
